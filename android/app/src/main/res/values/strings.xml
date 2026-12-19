@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Silat Knowledge</string>
+    <string name="title_activity_main">Silat Knowledge</string>
+    <string name="package_name">com.silatknowledge.app</string>
+    <string name="custom_url_scheme">com.silatknowledge.app</string>
+</resources>
