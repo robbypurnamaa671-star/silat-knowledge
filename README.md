@@ -31,7 +31,7 @@ In Android Studio: wait for Gradle sync, then **Run** on a phone or emulator, or
 
 Whenever you change web code or content, run `npm run android:sync` again before building in Android Studio.
 
-To regenerate icons and splash screens after editing `resources/*.svg`: render them to PNG, then `npx @capacitor/assets generate --android`.
+Icon and splash sources are the PNGs in `resources/` (the previous SVGs are kept in `resources/old/`). After replacing them, run `npx @capacitor/assets generate --android`. The full-screen opening artwork is `public/splash.webp`, shown by `index.html` and faded out by `src/splash.ts` (Android 12+ only allows an icon in the system splash).
 
 ### End-to-end test
 
